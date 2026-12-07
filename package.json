@@ -17,7 +17,7 @@
     "@tootallnate/once": "2.0.1",
     "basic-ftp": "6.2.2",
     "cookie": "0.7.2",
-    "cross-spawn": "7.0.6",
+    "cross-spawn": "7.1.1",
     "**/diff2html/diff": "5.2.2",
     "fast-xml-parser": "5.11.1",
     "form-data": "4.0.6",
